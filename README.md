@@ -11,6 +11,14 @@ The assignments are added here during the quarter.  Available so far:
 
 There will also be a **Final Project** due at the end of the course.
 
+## :computer: Lecture code
+
+The folder **code** has notebooks used in the lectures:
+
+- Regex_review.ipynb -- regular expressions in Python, for self-study (lecture 03)
+- regex_class_demo.ipynb -- the in-class regex demo (lecture 03), with its input file nlp_preprocessing_example.txt
+- PyTorch_intro.ipynb -- PyTorch for students who know Keras: tensors, gradients, the training loop, inference (optional; Section 6.1 also needs TensorFlow, which Colab has)
+
 ## :wrench: Development platforms
 
 Homework is done in a Python notebook (`.ipynb`).  You can work on **Google Colab** or on **your own machine**.
@@ -89,7 +97,7 @@ for lib in ["nltk", "transformers", "matplotlib"]:      # add the libraries the 
 
 ## :rocket: Note
 
-Partial code files are provided for some assignments.  They are jupyter notebook files and were tested to run on Google Colab.  You are encouraged to use the platform, taking advantage of the **"Free Colab Pro for students"** offer (free for one year; https://blog.google/outreach-initiatives/education/colab-higher-education/).
+Partial code files are provided for some assignments.  They are jupyter notebook files and were tested to run on Google Colab.  You are encouraged to use the platform.
 
 :smiley: To copy a Jupyter notebook from this repository and use it in Google Colab, follow these steps:
 
