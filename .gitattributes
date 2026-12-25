@@ -1,0 +1,5 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Keep the HW1 data files byte for byte: their Windows line ends (\r\n) are part of the assignment
+HW1/data/*.txt -text
